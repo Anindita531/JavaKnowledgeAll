@@ -1,0 +1,5 @@
+These are very important because:
+
+Abstract classes allow you to define a class that cannot be instantiated, but can contain both concrete and abstract methods.
+
+Interfaces allow you to define a contract, which multiple classes can implement—great for multiple inheritance simulation in Java.

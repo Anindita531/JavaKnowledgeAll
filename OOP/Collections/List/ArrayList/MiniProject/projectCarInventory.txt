@@ -1,0 +1,24 @@
+🚗 Mini-Project: Car Inventory System
+🎯 Purpose
+This project helps learners consolidate:
+
+Object-oriented design (using a Car class)
+
+Collection handling (ArrayList<Car>)
+
+CRUD operations (Create, Read, Update, Delete)
+
+Search functionality
+
+Optional: File I/O for saving/loading inventory
+
+🧱 Core Features
+Add Car: Create a new Car object and add it to the list
+
+Remove Car: Delete a car by object or index
+
+Update Car: Modify attributes like color or model
+
+Search Car: Find cars by model or color
+
+Display All: Print all car details in a readable format

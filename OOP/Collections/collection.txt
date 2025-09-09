@@ -1,0 +1,93 @@
+Java Collections Complete Guide
+1. List Interface
+Implementations: ArrayList, LinkedList, Vector
+Characteristics:
+
+	Ordered collection (maintains insertion order)
+
+	Allows duplicates
+
+	Index-based access
+
+Common Methods
+Method	Description
+add(E e)	Add element at end
+add(int index, E e)	Insert element at index
+get(int index)	Get element at index
+set(int index, E e)	Replace element at index
+remove(int index)	Remove element at index
+remove(Object o)	Remove first occurrence
+size()	Get number of elements
+contains(Object o)	Check if element exists
+isEmpty()	Check if empty
+indexOf(Object o)	Index of first occurrence
+lastIndexOf(Object o)	Index of last occurrence
+clear()	Remove all elements
+forEach(Consumer c)	Iterate with lambda
+toArray()	Convert to array
+2. Set Interface
+
+Implementations: HashSet, LinkedHashSet, TreeSet
+
+Characteristics:
+
+No duplicates
+
+HashSet → unordered, fast
+
+LinkedHashSet → maintains insertion order
+
+TreeSet → sorted order
+
+Common Methods
+Method	Description
+add(E e)	Add element
+remove(Object o)	Remove element
+contains(Object o)	Check if element exists
+isEmpty()	Check empty
+size()	Get size
+clear()	Remove all
+iterator()	Iterate elements
+
+
+3. HashSet / LinkedHashSet / TreeSet
+
+Characteristics:
+
+No duplicates
+
+HashSet → unordered
+
+LinkedHashSet → insertion order
+
+TreeSet → sorted
+
+Key Methods:
+
+Method	Description
+add(E e)	Add element
+remove(Object o)	Remove element
+contains(Object o)	Check existence
+size()	Number of elements
+isEmpty()	Check empty
+clear()	Remove all
+iterator()	Iterate elements
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

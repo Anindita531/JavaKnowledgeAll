@@ -1,0 +1,18 @@
+Interfaces
+1. What is an Interface?
+
+An interface is like a contract.
+
+It only has abstract methods (Java 8+ allows default & static methods too).
+
+A class implements an interface to provide concrete behavior.
+
+Keyword: interface
+
+2. Why use Interfaces?
+
+Achieve multiple inheritance in Java (a class can implement multiple interfaces).
+
+Ensure different classes follow the same method signatures.
+
+Decouples code → easier to maintain.
